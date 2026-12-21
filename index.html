@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="6; url=https://www.chavezpoon.com">
+    <title>Chavez Poon</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: #f4f4f4;
+        color: #171717;
+      }
+
+      main {
+        padding: 2rem;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(2rem, 8vw, 4rem);
+      }
+
+      p {
+        margin: 0;
+        font-size: 1.125rem;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #171717;
+          color: #f4f4f4;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You will be redirecting to my personal homepage.</h1>
+      <p>Redirecting to my main website in 6 seconds...</p>
+      <p>If not responding, please click <a href="https://www.chavezpoon.com">here</a>.</p>
+    </main>
+
+    <script>
+      window.setTimeout(function () {
+        window.location.replace("https://www.chavezpoon.com");
+      }, 6000);
+    </script>
+  </body>
+</html>
