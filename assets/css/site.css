@@ -269,7 +269,7 @@
         vertical-align: middle;
       }
 
-      .markdown-content p:has(img:not([src*="github-readme-stats"])) img {
+      .markdown-content p:has(img:not([src*="github-readme-stats"])) img:not([src*="ghchart.rshah.org"]) {
         width: auto;
         max-height: 44px;
         margin: 8px 12px 8px 0;
