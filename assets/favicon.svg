@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .mark {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: breathe 2.4s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: .72; transform: scale(.92); }
+      50% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mark { animation: none; opacity: 1; }
+    }
+  </style>
+  <text class="mark" x="32" y="49" text-anchor="middle" fill="#18181b" font-family="Lato, Arial, sans-serif" font-size="52" font-weight="900">C</text>
+</svg>
