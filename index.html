@@ -17,7 +17,10 @@
 
     <header class="site-header">
       <a class="site-title" href="#top">Chavez Poon</a>
-      <nav class="site-nav" aria-label="Page sections">
+      <button class="menu-toggle" type="button" aria-label="Open section menu" aria-controls="site-navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Page sections">
         <a href="#who">Who am I?</a>
         <a href="#skills">Skills</a>
         <a href="#websites">Websites</a>
@@ -236,8 +239,34 @@
       });
 
       const siteHeader = document.querySelector(".site-header");
+      const menuToggle = document.querySelector(".menu-toggle");
+      const siteNav = document.querySelector(".site-nav");
       const scrollCue = document.querySelector(".scroll-cue");
       let headerRevealed = false;
+
+      function closeMenu() {
+        siteHeader.classList.remove("is-menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open section menu");
+      }
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        siteHeader.classList.toggle("is-menu-open", !isOpen);
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Open section menu" : "Close section menu");
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) closeMenu();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+      });
+
+      window.matchMedia("(min-width: 641px)").addEventListener("change", closeMenu);
+
       function updateHeaderVisibility() {
         if (window.scrollY <= 0) headerRevealed = false;
         const isPastHero = headerRevealed || window.scrollY > 40;

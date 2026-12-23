@@ -79,6 +79,31 @@
         scrollbar-width: none;
       }
 
+      .menu-toggle {
+        display: none;
+        width: 44px;
+        height: 44px;
+        flex: 0 0 auto;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        padding: 0;
+        border: 0;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--foreground);
+        cursor: pointer;
+      }
+
+      .menu-toggle span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+      }
+
       .site-nav::-webkit-scrollbar {
         display: none;
       }
@@ -100,6 +125,7 @@
       }
 
       .site-header a:focus-visible,
+      .site-header button:focus-visible,
       .scroll-cue:focus-visible {
         outline: 2px solid var(--focus);
         outline-offset: 4px;
@@ -398,21 +424,54 @@
       @media (max-width: 640px) {
         .site-header {
           min-height: 58px;
-          gap: 16px;
+          justify-content: flex-end;
+          gap: 0;
           padding: 0 16px;
         }
 
         .site-title {
-          font-size: 14px;
+          display: none;
+        }
+
+        .menu-toggle {
+          display: flex;
         }
 
         .site-nav {
-          gap: 16px;
+          position: absolute;
+          top: calc(100% + 1px);
+          right: 12px;
+          display: none;
+          min-width: 190px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          overflow: visible;
+          padding: 8px;
+          border: 1px solid color-mix(in srgb, var(--faint) 22%, transparent);
+          border-radius: 12px;
+          background: var(--background);
+          box-shadow: 0 12px 32px rgba(24, 24, 27, 0.14);
+        }
+
+        .site-header.is-menu-open .site-nav {
+          display: flex;
         }
 
         .site-nav a {
-          padding: 20px 0 18px;
-          font-size: 12px;
+          padding: 12px;
+          border: 0;
+          border-radius: 7px;
+          font-size: 14px;
+        }
+
+        .site-nav a:hover,
+        .site-nav a[aria-current="location"] {
+          background: var(--hover);
+        }
+
+        .menu-toggle:hover {
+          background: var(--hover);
         }
 
         h1 {
