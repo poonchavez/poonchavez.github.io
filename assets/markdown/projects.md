@@ -13,3 +13,5 @@ A lightweight Visual Basic application for checking Windows activation status an
 
 - Project page: [https://poonchavez.github.io/windows-activation-helper](https://poonchavez.github.io/windows-activation-helper)
 - Source code: [https://github.com/poonchavez/windows-activation-helper](https://github.com/poonchavez/windows-activation-helper)
+
+![GitHub contribution history](https://ghchart.rshah.org/poonchavez)
