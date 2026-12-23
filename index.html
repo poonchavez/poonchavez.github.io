@@ -262,8 +262,10 @@
 
       function formatInline(value) {
         return escapeHtml(value)
-          .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g,
-            '<img src="$2" alt="$1" loading="lazy">')
+          .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, (match, alt, src) => {
+            const loading = src.includes("ghchart.rshah.org") ? "eager" : "lazy";
+            return `<img src="${src}" alt="${alt}" loading="${loading}">`;
+          })
           .replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g,
             '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
       }
