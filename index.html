@@ -3,57 +3,304 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="6; url=https://www.chavezpoon.com">
+    <meta name="theme-color" content="#f8f5ed">
+    <meta name="description" content="Chavez Poon — Catholic media producer, writer, and digital content creator.">
     <title>Chavez Poon</title>
-    <style>
-      :root {
-        color-scheme: light dark;
-        font-family: Arial, Helvetica, sans-serif;
-      }
-
-      body {
-        min-height: 100vh;
-        margin: 0;
-        display: grid;
-        place-items: center;
-        background: #f4f4f4;
-        color: #171717;
-      }
-
-      main {
-        padding: 2rem;
-        text-align: center;
-      }
-
-      h1 {
-        margin: 0 0 0.75rem;
-        font-size: clamp(2rem, 8vw, 4rem);
-      }
-
-      p {
-        margin: 0;
-        font-size: 1.125rem;
-      }
-
-      @media (prefers-color-scheme: dark) {
-        body {
-          background: #171717;
-          color: #f4f4f4;
-        }
-      }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
   </head>
   <body>
-    <main>
-      <h1>You will be redirecting to my personal homepage.</h1>
-      <p>Redirecting to my main website in 6 seconds...</p>
-      <p>If not responding, please click <a href="https://www.chavezpoon.com">here</a>.</p>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="site-title" href="#top">Chavez Poon</a>
+      <nav class="site-nav" aria-label="Page sections">
+        <a href="#who">Who am I?</a>
+        <a href="#skills">Skills</a>
+        <a href="#websites">Websites</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="content">
+        <p class="handle fade-up">Dixi, et salvavi animam meam!</p>
+        <h1 class="fade-up">Chavez Poon</h1>
+        <p class="bio fade-up">Filmmaker, video producer, writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
+
+        <ul class="socials fade-up" aria-label="Social links">
+          <li>
+            <a href="https://www.chavezpoon.com" target="_blank" rel="noopener noreferrer" aria-label="Personal website" title="Personal website">
+              <svg class="website-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5c4.5 2.5 9.5 2.5 14 0M5 16.5c4.5-2.5 9.5-2.5 14 0"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@cyrillusmariae" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+              <svg class="youtube-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.１7-.００６-.０８７-.００４-.１７１-.００７-.１７１-.００７c-１．１１-.０４９-２．１６７-.１２８-２．６５４-.２６a２．００７ ２．００７ ０ ０ １-１．４１５-１．４１９c-.１１１-.４１７-.１８５-.９８６-.２３５-１．５５８L．０９ ９．８２l-.００８-.１０４A３１．４ ３１．４ ０ ０ １ ０ ７．６８v-.１２２c．００２-.２１５．０１-
+
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/chavezpoon/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/poonlonghei/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/_chavhei03_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:hello@chavezpoon.com" aria-label="Email" title="Email">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383l-4.758 2.855L15 11.114v-5.73zm-.034 6.878L9.271 8.82 8 9.583 6.728 8.82l-5.694 3.44A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.739zM1 11.114l4.758-2.876L1 5.383v5.73z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <a class="scroll-cue" href="#who" aria-label="Scroll to Who am I?">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
+      </a>
     </main>
 
+    <div class="page-sections">
+      <section class="page-section" id="who" aria-labelledby="who-heading">
+        <div class="page-section-inner">
+          <div class="markdown-content" data-markdown="assets/markdown/who-am-i.md" aria-label="Who am I?"></div>
+        </div>
+      </section>
+      <section class="page-section" id="skills" aria-labelledby="skills-heading">
+        <div class="page-section-inner">
+          <div class="markdown-content" data-markdown="assets/markdown/skills.md" aria-label="My Technological Skills"></div>
+        </div>
+      </section>
+      <section class="page-section" id="websites" aria-labelledby="websites-heading">
+        <div class="page-section-inner">
+          <div class="markdown-content" data-markdown="assets/markdown/websites.md" aria-label="My Websites"></div>
+        </div>
+      </section>
+      <section class="page-section" id="projects" aria-labelledby="projects-heading">
+        <div class="page-section-inner">
+          <div class="markdown-content" data-markdown="assets/markdown/projects.md" aria-label="My Projects"></div>
+        </div>
+      </section>
+    </div>
+
     <script>
-      window.setTimeout(function () {
-        window.location.replace("https://www.chavezpoon.com");
-      }, 6000);
+      const canvas = document.getElementById("particles");
+      const context = canvas.getContext("2d");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let particles = [];
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      let pointer = { x: -1000, y: -1000 };
+
+      function particleCount() {
+        if (width < 640) return 38;
+        if (width < 1024) return 56;
+        return 76;
+      }
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        canvas.style.width = width + "px";
+        canvas.style.height = height + "px";
+        context.setTransform(dpr, 0, 0, dpr, 0, 0);
+        particles = Array.from({ length: particleCount() }, () => createParticle());
+      }
+
+      function createParticle(x, y) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 0.16 + Math.random() * 0.28;
+        return {
+          x: x ?? Math.random() * width,
+          y: y ?? Math.random() * height,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          radius: 0.8 + Math.random() * 0.9
+        };
+      }
+
+      function draw() {
+        context.clearRect(0, 0, width, height);
+        const particleColor = "24, 24, 27";
+
+        for (let i = 0; i < particles.length; i++) {
+          const particle = particles[i];
+          if (!reducedMotion) {
+            particle.x += particle.vx;
+            particle.y += particle.vy;
+          }
+          if (particle.x < -10) particle.x = width + 10;
+          if (particle.x > width + 10) particle.x = -10;
+          if (particle.y < -10) particle.y = height + 10;
+          if (particle.y > height + 10) particle.y = -10;
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const other = particles[j];
+            const dx = particle.x - other.x;
+            const dy = particle.y - other.y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+            if (distance < 145) {
+              context.strokeStyle = `rgba(${particleColor}, ${0.14 * (1 - distance / 145)})`;
+              context.lineWidth = 0.65;
+              context.beginPath();
+              context.moveTo(particle.x, particle.y);
+              context.lineTo(other.x, other.y);
+              context.stroke();
+            }
+          }
+
+          const dx = particle.x - pointer.x;
+          const dy = particle.y - pointer.y;
+          const pointerDistance = Math.sqrt(dx * dx + dy * dy);
+          if (pointerDistance < 155) {
+            context.strokeStyle = `rgba(${particleColor}, ${0.22 * (1 - pointerDistance / 155)})`;
+            context.beginPath();
+            context.moveTo(particle.x, particle.y);
+            context.lineTo(pointer.x, pointer.y);
+            context.stroke();
+          }
+
+          context.fillStyle = `rgba(${particleColor}, 0.48)`;
+          context.beginPath();
+          context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+          context.fill();
+        }
+
+        if (!reducedMotion) requestAnimationFrame(draw);
+      }
+
+      window.addEventListener("resize", resize);
+      window.addEventListener("pointermove", (event) => {
+        pointer.x = event.clientX;
+        pointer.y = event.clientY;
+      });
+      window.addEventListener("pointerleave", () => {
+        pointer.x = -1000;
+        pointer.y = -1000;
+      });
+      window.addEventListener("pointerdown", (event) => {
+        for (let i = 0; i < 8; i++) particles.push(createParticle(event.clientX, event.clientY));
+        if (particles.length > 90) particles.splice(0, particles.length - 90);
+      });
+
+      resize();
+      draw();
+
+      const sectionLinks = [...document.querySelectorAll(".site-nav a")];
+      const sectionObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const activeHref = `#${entry.target.id}`;
+          for (const link of sectionLinks) {
+            if (link.getAttribute("href") === activeHref) {
+              link.setAttribute("aria-current", "location");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          }
+        }
+      }, { rootMargin: "-25% 0px -60% 0px" });
+
+      document.querySelectorAll(".page-section[id]").forEach((section) => {
+        sectionObserver.observe(section);
+      });
+
+      const siteHeader = document.querySelector(".site-header");
+      const scrollCue = document.querySelector(".scroll-cue");
+      let headerRevealed = false;
+      function updateHeaderVisibility() {
+        if (window.scrollY <= 0) headerRevealed = false;
+        const isPastHero = headerRevealed || window.scrollY > 40;
+        siteHeader.classList.toggle("is-visible", isPastHero);
+        siteHeader.toggleAttribute("inert", !isPastHero);
+      }
+
+      scrollCue.addEventListener("click", () => {
+        headerRevealed = true;
+        siteHeader.classList.add("is-visible");
+        siteHeader.removeAttribute("inert");
+      });
+
+      window.addEventListener("scroll", updateHeaderVisibility, { passive: true });
+      updateHeaderVisibility();
+
+      function escapeHtml(value) {
+        return value.replace(/[&<>\"']/g, (character) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+        })[character]);
+      }
+
+      function formatInline(value) {
+        return escapeHtml(value)
+          .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g,
+            '<img src="$2" alt="$1" loading="lazy">')
+          .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+            '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+      }
+
+      function renderMarkdown(markdown, container) {
+        const lines = markdown.trim().split(/\r?\n/);
+        const output = [];
+        let paragraph = [];
+        let list = [];
+        const flushParagraph = () => {
+          if (paragraph.length) output.push(`<p>${paragraph.map(formatInline).join(" ")}</p>`);
+          paragraph = [];
+        };
+        const flushList = () => {
+          if (list.length) output.push(`<ul>${list.map((item) => `<li>${formatInline(item)}</li>`).join("")}</ul>`);
+          list = [];
+        };
+
+        for (const line of lines) {
+          const heading = line.match(/^(#{1,3})\s+(.+)$/);
+          const item = line.match(/^[-*]\s+(.+)$/);
+          if (heading) {
+            flushParagraph();
+            flushList();
+            const level = heading[1].length;
+            const tag = level === 1 ? "h2" : `h${level + 1}`;
+            const headingId = level === 1 ? ` id="${container.closest(".page-section").id}-heading"` : "";
+            output.push(`<${tag}${headingId}>${escapeHtml(heading[2])}</${tag}>`);
+          } else if (item) {
+            flushParagraph();
+            list.push(item[1]);
+          } else if (line.trim()) {
+            flushList();
+            paragraph.push(line.trim());
+          } else {
+            flushParagraph();
+            flushList();
+          }
+        }
+        flushParagraph();
+        flushList();
+        return output.join("");
+      }
+
+      document.querySelectorAll("[data-markdown]").forEach(async (container) => {
+        try {
+          const response = await fetch(container.dataset.markdown);
+          if (!response.ok) throw new Error(`Could not load ${container.dataset.markdown}`);
+          container.innerHTML = renderMarkdown(await response.text(), container);
+        } catch (error) {
+          console.error(error);
+        }
+      });
     </script>
   </body>
 </html>
