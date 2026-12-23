@@ -1,6 +1,6 @@
 # My Websites
 
-Here is a few websites I have created, which I mostly build with Hugo and simple HTML with CSS:
+Here is a few websites I have created, which I mostly build with Hugo or simple HTML with CSS:
 
 - [https://www.chavezpoon.com](https://www.chavezpoon.com) (My personal website, blog and portfolio)
 
