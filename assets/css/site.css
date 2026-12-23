@@ -296,9 +296,13 @@
 
       .markdown-content img[src*="ghchart.rshah.org"] {
         display: block;
-        width: min(100%, 720px);
+        width: min(100%, 900px);
         max-height: none;
-        margin: 16px auto;
+        margin: 24px auto;
+        padding: 16px;
+        border: 1px solid color-mix(in srgb, var(--faint) 22%, transparent);
+        border-radius: 12px;
+        background: #fff;
       }
 
       .markdown-content a {
