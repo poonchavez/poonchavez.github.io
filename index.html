@@ -22,6 +22,7 @@
         <a href="#skills" target="_blank" rel="noopener noreferrer">Skills</a>
         <a href="#websites" target="_blank" rel="noopener noreferrer">Websites</a>
         <a href="#projects" target="_blank" rel="noopener noreferrer">Projects</a>
+        <a href="#contact" target="_blank" rel="noopener noreferrer">Contact</a>
       </nav>
     </header>
 
@@ -99,6 +100,11 @@
       <section class="page-section" id="projects" aria-labelledby="projects-heading">
         <div class="page-section-inner">
           <div class="markdown-content" data-markdown="assets/markdown/projects.md" aria-label="My Projects"></div>
+        </div>
+      </section>
+      <section class="page-section" id="contact" aria-labelledby="contact-heading">
+        <div class="page-section-inner">
+          <div class="markdown-content" data-markdown="assets/markdown/contact.md" aria-label="Contact"></div>
         </div>
       </section>
     </div>
@@ -258,7 +264,7 @@
         return escapeHtml(value)
           .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g,
             '<img src="$2" alt="$1" loading="lazy">')
-          .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+          .replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g,
             '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
       }
 
