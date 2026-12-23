@@ -294,6 +294,13 @@
         object-fit: fill;
       }
 
+      .markdown-content img[src*="ghchart.rshah.org"] {
+        display: block;
+        width: min(100%, 720px);
+        max-height: none;
+        margin: 16px auto;
+      }
+
       .markdown-content a {
         color: var(--foreground);
         text-decoration-color: var(--faint);
