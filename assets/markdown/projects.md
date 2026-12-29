@@ -17,7 +17,7 @@ Martyrologium Romanum is an online digital catalogue of the Roman Martyrology, p
 
 - Source code: <a href="https://github.com/poonchavez/martyrologium-romanum" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/martyrologium-romanum</a>
 
-## 2. Windows Activation Helper
+**3. Windows Activation Helper**
 
 A lightweight Visual Basic application for checking Windows activation status and applying a valid product key that the user is licensed to use.
 
