@@ -8,4 +8,4 @@
 
 ![WordPress](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg) ![Hugo](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hugo.svg) ![Cloudflare](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg) ![Next.js](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg) ![Astro](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/astro.svg)
 
-![3D contribution graph](./profile-3d-contrib/profile-green-animate.svg)
+![3D contribution graph](/profile-3d-contrib/profile-green-animate.svg)

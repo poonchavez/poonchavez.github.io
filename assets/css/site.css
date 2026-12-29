@@ -295,10 +295,17 @@
         vertical-align: middle;
       }
 
-      .markdown-content p:has(img:not([src*="github-readme-stats"])) img:not([src*="ghchart.rshah.org"]) {
+      .markdown-content p:has(img:not([src*="github-readme-stats"])) img:not([src*="ghchart.rshah.org"]):not([src*="profile-3d-contrib"]) {
         width: auto;
         max-height: 44px;
         margin: 8px 12px 8px 0;
+      }
+
+      .markdown-content img[src*="profile-3d-contrib"] {
+        display: block;
+        width: min(100%, 960px);
+        max-height: none;
+        margin: 28px auto;
       }
 
       .markdown-content p:has(img:not([src*="github-readme-stats"])) {
@@ -424,20 +431,22 @@
       @media (max-width: 640px) {
         .site-header {
           min-height: 58px;
-          justify-content: flex-end;
-          gap: 0;
+          justify-content: space-between;
+          gap: 12px;
           padding: 0 16px;
         }
 
         .site-title {
-          display: none;
+          order: 2;
         }
 
         .menu-toggle {
           display: flex;
+          order: 1;
         }
 
         .site-nav {
+          order: 3;
           position: absolute;
           top: calc(100% + 1px);
           right: 12px;

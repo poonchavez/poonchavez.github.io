@@ -291,7 +291,7 @@
 
       function formatInline(value) {
         return escapeHtml(value)
-          .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, (match, alt, src) => {
+          .replace(/!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^\s)]+)\)/g, (match, alt, src) => {
             const loading = src.includes("ghchart.rshah.org") ? "eager" : "lazy";
             return `<img src="${src}" alt="${alt}" loading="${loading}">`;
           })

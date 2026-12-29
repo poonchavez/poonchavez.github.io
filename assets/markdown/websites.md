@@ -8,4 +8,4 @@ Here is a few websites I have created, which I mostly build with Hugo or simple 
 
 - [https://clamansindeserto.pages.dev](https://clamansindeserto.pages.dev) (My personal blog in Chinese)
 
-- [https://lumenorientale.pages.dev](https://lumenorientale.pages.dev) (My Roman Catholic publication website)
+- [https://lux-mundi-productions.pages.dev/](https://lux-mundi-productions.pages.dev/) (My personal media production company)
