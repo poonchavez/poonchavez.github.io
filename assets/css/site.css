@@ -437,12 +437,12 @@
         }
 
         .site-title {
-          order: 2;
+          order: 1;
         }
 
         .menu-toggle {
           display: flex;
-          order: 1;
+          order: 2;
         }
 
         .site-nav {
