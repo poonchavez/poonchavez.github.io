@@ -8,6 +8,4 @@
 
 ![WordPress](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg) ![Hugo](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hugo.svg) ![Cloudflare](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg) ![Next.js](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg) ![Astro](https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/astro.svg)
 
-![GitHub profile statistics](https://github-readme-stats.vercel.app/api?username=poonchavez&theme=vue-dark&show_icons=true&hide_border=true&count_private=true) ![Top programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poonchavez&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
-
-![GitHub contribution history](https://ghchart.rshah.org/3f4856/poonchavez)
+![3D contribution graph](./profile-3d-contrib/profile-green-animate.svg)
