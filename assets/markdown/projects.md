@@ -7,8 +7,6 @@ Ordo Missæ is a digital archive and scholarly reference library dedicated to do
 - Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
 - Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
 
-<br>
-
 ## 2. Martyrologium Romanum -- Roman Martyrology
 
 Martyrologium Romanum is an online digital catalogue of the Roman Martyrology, providing an organized and accessible collection of commemorations of saints, blesseds, and martyrs of the Roman Catholic Church. Entries are arranged according to the liturgical calendar, allowing visitors to browse and consult the commemorations for each day of the year. The project aims to make this important part of the Church's liturgical and historical heritage readily accessible for study, reference, and personal devotion.
@@ -16,8 +14,6 @@ Martyrologium Romanum is an online digital catalogue of the Roman Martyrology, p
 - Project page: <a href="https://martyrologium-romanum.pages.dev" target="_blank" rel="noopener noreferrer">https://martyrologium-romanum.pages.dev</a>
 
 - Source code: <a href="https://github.com/poonchavez/martyrologium-romanum" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/martyrologium-romanum</a>
-
-<br>
 
 ## 3. Windows Activation Helper
 
