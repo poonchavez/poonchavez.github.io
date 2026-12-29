@@ -1,6 +1,6 @@
 # Contact
 
-Whether you have a work enquiry, a project idea, or just want to say hello, feel free to email me or send me a message on WhatsApp.
+Whether you have a project idea, a work enquiry, a question, or simply want to say hello, you're always welcome to get in touch! I'd be delighted to hear from you. Feel free to drop me an email or send me a message on WhatsApp. Looking forward to hearing from you!
 
 - Email: [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com)
 

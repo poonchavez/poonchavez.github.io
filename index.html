@@ -220,9 +220,22 @@
       draw();
 
       const sectionLinks = [...document.querySelectorAll(".site-nav a")];
+      const favicon = document.querySelector('link[rel="icon"]');
+      const sectionEmojis = {
+        who: "🕯️",
+        skills: "💻",
+        websites: "🌐",
+        projects: "🎬",
+        contact: "✉️"
+      };
+      function setFavicon(emoji) {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#f8f5ed"/><text x="32" y="51" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46">${emoji}</text></svg>`;
+        favicon.href = `data:image/svg+xml,${encodeURIComponent(svg)}`;
+      }
       const sectionObserver = new IntersectionObserver((entries) => {
         for (const entry of entries) {
           if (!entry.isIntersecting) continue;
+          setFavicon(sectionEmojis[entry.target.id] || "🕯️");
           const activeHref = `#${entry.target.id}`;
           for (const link of sectionLinks) {
             if (link.getAttribute("href") === activeHref) {
