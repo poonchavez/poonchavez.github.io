@@ -107,7 +107,41 @@
       </section>
       <section class="page-section" id="projects" aria-labelledby="projects-heading">
         <div class="page-section-inner">
-          <div class="markdown-content" data-markdown="assets/markdown/projects.md" aria-label="My Projects"></div>
+          <div class="projects-content" aria-label="My Projects">
+            <h2 id="projects-heading">My Projects</h2>
+            <div class="project-grid">
+              <article class="project-card">
+                <button class="project-card-toggle" type="button" aria-expanded="false" aria-controls="project-ordo-details">
+                  <span class="project-logo-wrap"><img class="project-logo" src="https://ordo-missae.pages.dev/favicon.ico" alt="" loading="lazy"><span class="project-logo-fallback" aria-hidden="true">OM</span></span>
+                  <span class="project-card-title">Ordo Missæ</span>
+                  <span class="project-card-subtitle">Order of Holy Mass</span>
+                  <span class="project-card-hint">View project <span aria-hidden="true">↗</span></span>
+                </button>
+                <div class="project-details" id="project-ordo-details" hidden>
+                  <p>A digital archive and scholarly reference library documenting the Order of Holy Mass across the Latin liturgical traditions of the Roman Catholic Church. Explore liturgical texts and historical editions for consultation, comparison, and research into the development of the Roman Rite.</p>
+                  <div class="project-actions">
+                    <a href="https://ordo-missae.pages.dev/" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <button class="project-card-toggle" type="button" aria-expanded="false" aria-controls="project-martyrologium-details">
+                  <span class="project-logo-wrap"><img class="project-logo" src="https://martyrologium-romanum.pages.dev/favicon.ico" alt="" loading="lazy"><span class="project-logo-fallback" aria-hidden="true">MR</span></span>
+                  <span class="project-card-title">Martyrologium Romanum</span>
+                  <span class="project-card-subtitle">Roman Martyrology</span>
+                  <span class="project-card-hint">View project <span aria-hidden="true">↗</span></span>
+                </button>
+                <div class="project-details" id="project-martyrologium-details" hidden>
+                  <p>An online catalogue of the Roman Martyrology, bringing together commemorations of saints, blesseds, and martyrs. Browse entries by the liturgical calendar and consult this part of the Church’s liturgical and historical heritage for study, reference, and personal devotion.</p>
+                  <div class="project-actions">
+                    <a href="https://martyrologium-romanum.pages.dev/" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/poonchavez/martyrologium-romanum" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
       <section class="page-section" id="contact" aria-labelledby="contact-heading">
@@ -365,6 +399,23 @@
         } catch (error) {
           console.error(error);
         }
+      });
+
+      document.querySelectorAll(".project-card-toggle").forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+          const expanded = toggle.getAttribute("aria-expanded") === "true";
+          toggle.setAttribute("aria-expanded", String(!expanded));
+          document.getElementById(toggle.getAttribute("aria-controls")).hidden = expanded;
+          toggle.closest(".project-card").classList.toggle("is-open", !expanded);
+        });
+      });
+
+      document.querySelectorAll(".project-logo").forEach((logo) => {
+        logo.addEventListener("error", () => {
+          logo.hidden = true;
+          logo.nextElementSibling.hidden = false;
+        });
+        if (logo.complete && logo.naturalWidth === 0) logo.dispatchEvent(new Event("error"));
       });
     </script>
   </body>
