@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    :root {
+      --ink: #18364a;
+      --gold: #a77a2d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f5f1e8;
+        --gold: #e2bd64;
+      }
+    }
+  </style>
+  <g fill="none" stroke="var(--gold)" stroke-linecap="round">
+    <circle cx="32" cy="32" r="23" stroke-width="2.5" />
+    <path
+      d="M32 2v7m0 46v7M2 32h7m46 0h7M10.8 10.8l5 5m32.4 32.4 5 5m0-42.4-5 5m-32.4 32.4-5 5"
+      stroke-width="2.5"
+    />
+  </g>
+  <path
+    fill="var(--ink)"
+    d="M28 13h8v13h13v8H36v17h-8V34H15v-8h13z"
+  />
+  <circle cx="32" cy="32" r="3" fill="var(--gold)" />
+</svg>
