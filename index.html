@@ -31,7 +31,7 @@
 
     <main id="top">
       <div class="content">
-        <p class="handle fade-up"><span class="typing-text" role="text" aria-label="Dixi, et salvavi animam meam! Veritatem Facientes in Caritate. Ex umbris et imaginibus in veritatem.">Dixi, et salvavi animam meam!</span></p>
+        <p class="handle fade-up"><span class="typing-text" role="text" aria-label="Dixi, et salvavi animam meam! Veritatem Facientes in Caritate. Ex umbris et imaginibus in veritatem."></span></p>
         <h1 class="fade-up">Chavez Poon</h1>
         <p class="bio fade-up">Filmmaker, video producer, writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
 
@@ -167,9 +167,11 @@
         "Ex umbris et imaginibus in veritatem."
       ];
 
-      if (!reducedMotion) {
+      if (reducedMotion) {
+        typingText.textContent = typingPhrases[0];
+      } else {
         let phraseIndex = 0;
-        let characterIndex = typingPhrases[0].length;
+        let characterIndex = 0;
         let deleting = false;
 
         function typeNextCharacter() {
@@ -189,13 +191,10 @@
           }
 
           characterIndex += deleting ? -1 : 1;
-          window.setTimeout(typeNextCharacter, deleting ? 35 : 75);
+          window.setTimeout(typeNextCharacter, deleting ? 50 : 120);
         }
 
-        window.setTimeout(() => {
-          deleting = true;
-          typeNextCharacter();
-        }, 1800);
+        window.setTimeout(typeNextCharacter, 350);
       }
       let particles = [];
       let width = 0;
