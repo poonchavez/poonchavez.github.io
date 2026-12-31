@@ -1,6 +1,6 @@
-# Chavez Poon — Personal Website
+# Chavez Poon's Personal Portfolio Website
 
-A static personal portfolio site for Chavez Poon, published at [poonchavez.github.io](https://poonchavez.github.io/).
+A static personal portfolio website for Chavez Poon, published at [poonchavez.github.io](https://poonchavez.github.io/).
 
 ## Stack
 

@@ -31,7 +31,7 @@
 
     <main id="top">
       <div class="content">
-        <p class="handle fade-up">Dixi, et salvavi animam meam!</p>
+        <p class="handle fade-up"><span class="typing-text" aria-hidden="true">Dixi, et salvavi animam meam!</span><span class="sr-only">Dixi, et salvavi animam meam! Veritatem Facientes in Caritate. Ex umbris et imaginibus in veritatem.</span></p>
         <h1 class="fade-up">Chavez Poon</h1>
         <p class="bio fade-up">Filmmaker, video producer, writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
 
@@ -74,6 +74,11 @@
           <li>
             <a href="https://chavezpoon.medium.com/" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.6 8c0 2.21-1.79 4-4 4s-4-1.79-4-4 1.79-4 4-4 4 1.79 4 4zm4.4 0c0 2.08-.895 3.77-2 3.77S10 10.08 10 8s.895-3.77 2-3.77S14 5.92 14 8zm1.5 0c0 1.86-.315 3.37-.7 3.37s-.7-1.51-.7-3.37.315-3.37.7-3.37.7 1.51.7 3.37z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://cyrillusmariae.substack.com" target="_blank" rel="noopener noreferrer" aria-label="Substack" title="Substack">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
             </a>
           </li>
           <li>
@@ -155,6 +160,43 @@
       const canvas = document.getElementById("particles");
       const context = canvas.getContext("2d");
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const typingText = document.querySelector(".typing-text");
+      const typingPhrases = [
+        "Dixi, et salvavi animam meam!",
+        "Veritatem Facientes in Caritate.",
+        "Ex umbris et imaginibus in veritatem."
+      ];
+
+      if (!reducedMotion) {
+        let phraseIndex = 0;
+        let characterIndex = typingPhrases[0].length;
+        let deleting = false;
+
+        function typeNextCharacter() {
+          const phrase = typingPhrases[phraseIndex];
+          typingText.textContent = phrase.slice(0, characterIndex);
+
+          if (!deleting && characterIndex === phrase.length) {
+            deleting = true;
+            window.setTimeout(typeNextCharacter, 1400);
+            return;
+          }
+          if (deleting && characterIndex === 0) {
+            deleting = false;
+            phraseIndex = (phraseIndex + 1) % typingPhrases.length;
+            window.setTimeout(typeNextCharacter, 350);
+            return;
+          }
+
+          characterIndex += deleting ? -1 : 1;
+          window.setTimeout(typeNextCharacter, deleting ? 35 : 75);
+        }
+
+        window.setTimeout(() => {
+          deleting = true;
+          typeNextCharacter();
+        }, 1800);
+      }
       let particles = [];
       let width = 0;
       let height = 0;

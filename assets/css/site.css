@@ -170,6 +170,32 @@
         letter-spacing: 0.12em;
       }
 
+      .typing-text::after {
+        content: "";
+        display: inline-block;
+        height: 1em;
+        margin-left: 0.12em;
+        border-right: 1px solid currentColor;
+        vertical-align: -0.12em;
+        animation: typing-caret 800ms steps(1, end) infinite;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      @keyframes typing-caret {
+        50% { opacity: 0; }
+      }
+
       h1 {
         margin: 16px 0 0;
         color: var(--foreground);
@@ -189,8 +215,8 @@
       }
 
       .socials {
-        display: flex;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: repeat(5, 44px);
         justify-content: center;
         gap: 8px;
         margin: 40px 0 0;
@@ -695,6 +721,10 @@
         .fade-up {
           opacity: 1;
           transform: none;
+          animation: none;
+        }
+
+        .typing-text::after {
           animation: none;
         }
       }
