@@ -6,6 +6,14 @@
     <meta name="theme-color" content="#f8f5ed">
     <meta name="description" content="Chavez Poon — Catholic media producer, writer, and digital content creator.">
     <title>Chavez Poon</title>
+    <script>
+      try {
+        if (localStorage.getItem("site-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          document.querySelector('meta[name="theme-color"]').content = "#121418";
+        }
+      } catch (error) {}
+    </script>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +34,9 @@
         <a href="#websites">Websites</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.5 8.5 0 0 1 8.8 3.6 8.5 8.5 0 1 0 20.4 15.2Z"/></svg>
+        </button>
       </nav>
     </header>
 
@@ -203,9 +214,9 @@
       let pointer = { x: -1000, y: -1000 };
 
       function particleCount() {
-        if (width < 640) return 38;
-        if (width < 1024) return 56;
-        return 76;
+        if (width < 640) return 100;
+        if (width < 1024) return 160;
+        return 220;
       }
 
       function resize() {
@@ -234,7 +245,7 @@
 
       function draw() {
         context.clearRect(0, 0, width, height);
-        const particleColor = "24, 24, 27";
+        const particleColor = getComputedStyle(document.documentElement).getPropertyValue("--particle-color").trim();
 
         for (let i = 0; i < particles.length; i++) {
           const particle = particles[i];
@@ -293,7 +304,8 @@
       });
       window.addEventListener("pointerdown", (event) => {
         for (let i = 0; i < 8; i++) particles.push(createParticle(event.clientX, event.clientY));
-        if (particles.length > 90) particles.splice(0, particles.length - 90);
+        const maxParticles = particleCount() + 24;
+        if (particles.length > maxParticles) particles.splice(0, particles.length - maxParticles);
       });
 
       resize();
@@ -301,6 +313,29 @@
 
       const sectionLinks = [...document.querySelectorAll(".site-nav a")];
       const favicon = document.querySelector('link[rel="icon"]');
+      const themeToggle = document.querySelector(".theme-toggle");
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const themeIcons = {
+        light: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.5 8.5 0 0 1 8.8 3.6 8.5 8.5 0 1 0 20.4 15.2Z"/></svg>',
+        dark: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>'
+      };
+      function updateThemeToggle() {
+        const isDark = document.documentElement.dataset.theme === "dark";
+        const label = isDark ? "Switch to light mode" : "Switch to dark mode";
+        themeToggle.innerHTML = isDark ? themeIcons.dark : themeIcons.light;
+        themeToggle.setAttribute("aria-label", label);
+        themeToggle.title = label;
+      }
+      updateThemeToggle();
+      themeToggle.addEventListener("click", () => {
+        const isDark = document.documentElement.dataset.theme !== "dark";
+        document.documentElement.dataset.theme = isDark ? "dark" : "light";
+        themeColor.content = isDark ? "#121418" : "#f8f5ed";
+        updateThemeToggle();
+        try {
+          localStorage.setItem("site-theme", isDark ? "dark" : "light");
+        } catch (error) {}
+      });
       const sectionEmojis = {
         who: "🕯️",
         skills: "💻",
@@ -309,7 +344,8 @@
         contact: "✉️"
       };
       function setFavicon(emoji) {
-        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#f8f5ed"/><text x="32" y="51" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46">${emoji}</text></svg>`;
+        const background = document.documentElement.dataset.theme === "dark" ? "#121418" : "#f8f5ed";
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="${background}"/><text x="32" y="51" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46">${emoji}</text></svg>`;
         favicon.href = `data:image/svg+xml,${encodeURIComponent(svg)}`;
       }
       const sectionObserver = new IntersectionObserver((entries) => {

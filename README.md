@@ -6,9 +6,13 @@ A static personal portfolio website for Chavez Poon, published at [poonchavez.gi
 
 - **HTML5** provides the page structure and content containers.
 - **CSS3** handles layout, responsive styling, animations, and reduced-motion support. The site uses the Lato font from Google Fonts.
-- **Vanilla JavaScript** powers the animated particle canvas, responsive navigation, section tracking, project cards, and a small Markdown renderer.
+- **Vanilla JavaScript** powers the animated particle canvas, responsive navigation, section tracking, project cards, dark mode, and a small Markdown renderer.
 - **Markdown** files in `assets/markdown/` contain the Who am I, Skills, Websites, and Contact section content. `index.html` loads and renders them in the browser.
 - There is no application framework, package manager, build step, or runtime dependency.
+
+## Appearance
+
+Use the moon or sun button at the end of the navigation bar, after **Contact**, to switch between light and dark themes. The selection is saved in the browser and restored on the next visit. Light mode is used when no preference has been saved.
 
 ## Repository layout
 

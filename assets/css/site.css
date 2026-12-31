@@ -7,6 +7,21 @@
         --footer: #8f8a80;
         --hover: rgba(24, 24, 27, 0.05);
         --focus: #0ea5e9;
+        --particle-color: 24, 24, 27;
+        --surface: #fff;
+      }
+
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --background: #121418;
+        --foreground: #f1f1f3;
+        --muted: #c0c1c8;
+        --faint: #a0a2ad;
+        --footer: #92949e;
+        --hover: rgba(241, 241, 243, 0.08);
+        --focus: #67c7ff;
+        --particle-color: 225, 228, 238;
+        --surface: #1b1e24;
       }
 
       * {
@@ -122,6 +137,36 @@
       .site-nav a[aria-current="location"] {
         border-bottom-color: var(--foreground);
         color: var(--foreground);
+      }
+
+      .theme-toggle {
+        display: grid;
+        width: 40px;
+        height: 40px;
+        flex: 0 0 auto;
+        place-items: center;
+        padding: 0;
+        border: 0;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--faint);
+        cursor: pointer;
+        transition: background-color 180ms ease, color 180ms ease;
+      }
+
+      .theme-toggle:hover {
+        background: var(--hover);
+        color: var(--foreground);
+      }
+
+      .theme-toggle svg {
+        width: 19px;
+        height: 19px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.7;
       }
 
       .site-header a:focus-visible,
@@ -287,7 +332,7 @@
         overflow: hidden;
         border: 1px solid color-mix(in srgb, var(--faint) 22%, transparent);
         border-radius: 18px;
-        background: color-mix(in srgb, var(--background) 90%, white);
+        background: color-mix(in srgb, var(--background) 90%, var(--surface));
         box-shadow: 0 12px 32px rgba(24, 24, 27, 0.045);
         transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
       }
@@ -332,7 +377,7 @@
         overflow: hidden;
         border: 1px solid color-mix(in srgb, var(--faint) 16%, transparent);
         border-radius: 22px;
-        background: #fff;
+        background: var(--surface);
         box-shadow: 0 8px 22px rgba(24, 24, 27, 0.08);
       }
 
@@ -514,7 +559,7 @@
         padding: 20px;
         border: 1px solid color-mix(in srgb, var(--faint) 22%, transparent);
         border-radius: 12px;
-        background: #fff;
+        background: var(--surface);
       }
 
       .markdown-content a {
@@ -667,6 +712,10 @@
           border: 0;
           border-radius: 7px;
           font-size: 14px;
+        }
+
+        .theme-toggle {
+          margin: 4px 8px;
         }
 
         .site-nav a:hover,
