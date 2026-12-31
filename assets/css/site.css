@@ -8,8 +8,8 @@
         --hover: rgba(24, 24, 27, 0.05);
         --focus: #0ea5e9;
         --particle-color: 24, 24, 27;
-        --galaxy-haze: rgba(102, 119, 195, 0.045);
-        --galaxy-core: rgba(147, 155, 220, 0.09);
+        --galaxy-haze: rgba(102, 119, 195, 0.08);
+        --galaxy-core: rgba(147, 155, 220, 0.15);
         --shooting-star-color: 111, 126, 190;
         --surface: #fff;
       }
@@ -24,8 +24,8 @@
         --hover: rgba(241, 241, 243, 0.08);
         --focus: #67c7ff;
         --particle-color: 225, 228, 238;
-        --galaxy-haze: rgba(83, 105, 196, 0.16);
-        --galaxy-core: rgba(175, 185, 255, 0.25);
+        --galaxy-haze: rgba(83, 105, 196, 0.2);
+        --galaxy-core: rgba(175, 185, 255, 0.32);
         --shooting-star-color: 205, 218, 255;
         --surface: #1b1e24;
       }
