@@ -8,9 +8,9 @@
         --hover: rgba(24, 24, 27, 0.05);
         --focus: #0ea5e9;
         --particle-color: 24, 24, 27;
-        --galaxy-haze: rgba(102, 119, 195, 0.08);
-        --galaxy-core: rgba(147, 155, 220, 0.15);
-        --shooting-star-color: 111, 126, 190;
+        --galaxy-haze: rgba(156, 164, 181, 0.2);
+        --galaxy-core: rgba(255, 255, 255, 0.82);
+        --shooting-star-color: 194, 201, 216;
         --surface: #fff;
       }
 

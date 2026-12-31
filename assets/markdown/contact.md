@@ -4,4 +4,4 @@ Whether you have a project idea, a work enquiry, a question, or simply want to s
 
 - Email: [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com)
 
-- WhatsApp: [(+44) 7787 618086](https://wa.me/447787618086)
+- WhatsApp: [(+44) 7787 618086](https://wa.me/447787618086) / [(+852) 9452 1580](https://wa.me/85294521580)
