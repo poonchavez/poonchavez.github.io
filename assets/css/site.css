@@ -255,10 +255,6 @@
         width: min(100%, 760px);
       }
 
-      #projects .page-section-inner {
-        width: min(100%, 1040px);
-      }
-
       .projects-content h2 {
         margin: 0 0 32px;
         color: var(--foreground);
