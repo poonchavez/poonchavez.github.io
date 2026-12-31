@@ -301,6 +301,7 @@
         border: 0;
         background: transparent;
         color: var(--foreground);
+        font-family: inherit;
         cursor: pointer;
         text-align: center;
       }
