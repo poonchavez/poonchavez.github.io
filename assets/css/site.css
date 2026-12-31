@@ -568,6 +568,14 @@
         background: var(--surface);
       }
 
+      :root[data-theme="dark"] #skills .markdown-content img[alt="WordPress"],
+      :root[data-theme="dark"] #skills .markdown-content img[alt="Hugo"],
+      :root[data-theme="dark"] #skills .markdown-content img[alt="Cloudflare"],
+      :root[data-theme="dark"] #skills .markdown-content img[alt="Next.js"],
+      :root[data-theme="dark"] #skills .markdown-content img[alt="Astro"] {
+        filter: brightness(0) invert(1);
+      }
+
       .markdown-content a {
         color: var(--foreground);
         text-decoration-color: var(--faint);
