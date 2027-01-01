@@ -3,17 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f8f5ed">
+    <meta name="theme-color" content="#121418">
     <meta name="description" content="Chavez Poon — Catholic media producer, writer, and digital content creator.">
     <title>Chavez Poon</title>
-    <script>
-      try {
-        if (localStorage.getItem("site-theme") === "dark") {
-          document.documentElement.dataset.theme = "dark";
-          document.querySelector('meta[name="theme-color"]').content = "#121418";
-        }
-      } catch (error) {}
-    </script>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,9 +26,6 @@
         <a href="#websites">Websites</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.5 8.5 0 0 1 8.8 3.6 8.5 8.5 0 1 0 20.4 15.2Z"/></svg>
-        </button>
       </nav>
     </header>
 
@@ -44,7 +33,7 @@
       <div class="content">
         <p class="handle fade-up"><span class="typing-text" role="text" aria-label="Dixi, et salvavi animam meam! Veritatem Facientes in Caritate. Ex umbris et imaginibus in veritatem."></span></p>
         <h1 class="fade-up">Chavez Poon</h1>
-        <p class="bio fade-up">Independent filmmaker, video producer, freelance writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
+        <p class="bio fade-up">Independent filmmaker, video producer, freelance writer, and digital content creator.<br><br>I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
 
         <ul class="socials fade-up" aria-label="Social links">
           <li>
@@ -418,29 +407,6 @@
 
       const sectionLinks = [...document.querySelectorAll(".site-nav a")];
       const favicon = document.querySelector('link[rel="icon"]');
-      const themeToggle = document.querySelector(".theme-toggle");
-      const themeColor = document.querySelector('meta[name="theme-color"]');
-      const themeIcons = {
-        light: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 15.2A8.5 8.5 0 0 1 8.8 3.6 8.5 8.5 0 1 0 20.4 15.2Z"/></svg>',
-        dark: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>'
-      };
-      function updateThemeToggle() {
-        const isDark = document.documentElement.dataset.theme === "dark";
-        const label = isDark ? "Switch to light mode" : "Switch to dark mode";
-        themeToggle.innerHTML = isDark ? themeIcons.dark : themeIcons.light;
-        themeToggle.setAttribute("aria-label", label);
-        themeToggle.title = label;
-      }
-      updateThemeToggle();
-      themeToggle.addEventListener("click", () => {
-        const isDark = document.documentElement.dataset.theme !== "dark";
-        document.documentElement.dataset.theme = isDark ? "dark" : "light";
-        themeColor.content = isDark ? "#121418" : "#f8f5ed";
-        updateThemeToggle();
-        try {
-          localStorage.setItem("site-theme", isDark ? "dark" : "light");
-        } catch (error) {}
-      });
       const sectionEmojis = {
         who: "🕯️",
         skills: "💻",
@@ -449,7 +415,7 @@
         contact: "✉️"
       };
       function setFavicon(emoji) {
-        const background = document.documentElement.dataset.theme === "dark" ? "#121418" : "#f8f5ed";
+        const background = "#121418";
         const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="${background}"/><text x="32" y="51" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46">${emoji}</text></svg>`;
         favicon.href = `data:image/svg+xml,${encodeURIComponent(svg)}`;
       }

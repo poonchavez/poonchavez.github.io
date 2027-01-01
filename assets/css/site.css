@@ -1,20 +1,4 @@
       :root {
-        color-scheme: light;
-        --background: #f8f5ed;
-        --foreground: #18181b;
-        --muted: #52525b;
-        --faint: #71717a;
-        --footer: #8f8a80;
-        --hover: rgba(24, 24, 27, 0.05);
-        --focus: #0ea5e9;
-        --particle-color: 24, 24, 27;
-        --galaxy-haze: rgba(156, 164, 181, 0.2);
-        --galaxy-core: rgba(255, 255, 255, 0.82);
-        --shooting-star-color: 194, 201, 216;
-        --surface: #fff;
-      }
-
-      :root[data-theme="dark"] {
         color-scheme: dark;
         --background: #121418;
         --foreground: #f1f1f3;
@@ -143,36 +127,6 @@
       .site-nav a[aria-current="location"] {
         border-bottom-color: var(--foreground);
         color: var(--foreground);
-      }
-
-      .theme-toggle {
-        display: grid;
-        width: 40px;
-        height: 40px;
-        flex: 0 0 auto;
-        place-items: center;
-        padding: 0;
-        border: 0;
-        border-radius: 8px;
-        background: transparent;
-        color: var(--faint);
-        cursor: pointer;
-        transition: background-color 180ms ease, color 180ms ease;
-      }
-
-      .theme-toggle:hover {
-        background: var(--hover);
-        color: var(--foreground);
-      }
-
-      .theme-toggle svg {
-        width: 19px;
-        height: 19px;
-        fill: none;
-        stroke: currentColor;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        stroke-width: 1.7;
       }
 
       .site-header a:focus-visible,
@@ -612,11 +566,11 @@
         background: var(--surface);
       }
 
-      :root[data-theme="dark"] #skills .markdown-content img[alt="WordPress"],
-      :root[data-theme="dark"] #skills .markdown-content img[alt="Hugo"],
-      :root[data-theme="dark"] #skills .markdown-content img[alt="Cloudflare"],
-      :root[data-theme="dark"] #skills .markdown-content img[alt="Next.js"],
-      :root[data-theme="dark"] #skills .markdown-content img[alt="Astro"] {
+      #skills .markdown-content img[alt="WordPress"],
+      #skills .markdown-content img[alt="Hugo"],
+      #skills .markdown-content img[alt="Cloudflare"],
+      #skills .markdown-content img[alt="Next.js"],
+      #skills .markdown-content img[alt="Astro"] {
         filter: brightness(0) invert(1);
       }
 
@@ -770,10 +724,6 @@
           border: 0;
           border-radius: 7px;
           font-size: 14px;
-        }
-
-        .theme-toggle {
-          margin: 4px 8px;
         }
 
         .site-nav a:hover,
