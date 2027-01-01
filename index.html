@@ -44,7 +44,7 @@
       <div class="content">
         <p class="handle fade-up"><span class="typing-text" role="text" aria-label="Dixi, et salvavi animam meam! Veritatem Facientes in Caritate. Ex umbris et imaginibus in veritatem."></span></p>
         <h1 class="fade-up">Chavez Poon</h1>
-        <p class="bio fade-up">Filmmaker, video producer, writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
+        <p class="bio fade-up">Independent filmmaker, video producer, freelance writer, and digital content creator. I create work about the Sacred Liturgy, Catholic traditions, and the Church’s history.</p>
 
         <ul class="socials fade-up" aria-label="Social links">
           <li>
@@ -151,34 +151,38 @@
             <h2 id="projects-heading">My Projects</h2>
             <div class="project-grid">
               <article class="project-card">
-                <button class="project-card-toggle" type="button" aria-expanded="false" aria-controls="project-ordo-details">
+                <button class="project-card-toggle" type="button" aria-haspopup="dialog" aria-controls="project-ordo-details">
                   <span class="project-logo-wrap"><img class="project-logo" src="assets/images/om-icon.svg" alt="" loading="lazy"><span class="project-logo-fallback" aria-hidden="true" hidden>OM</span></span>
                   <span class="project-card-title">Ordo Missæ</span>
                   <span class="project-card-subtitle">Order of Holy Mass</span>
                   <span class="project-card-hint">View project <span aria-hidden="true">↗</span></span>
                 </button>
-                <div class="project-details" id="project-ordo-details" hidden>
+                <dialog class="project-details" id="project-ordo-details" aria-labelledby="project-ordo-title">
+                  <button class="project-dialog-close" type="button" aria-label="Close project details">×</button>
+                  <h3 id="project-ordo-title">Ordo Missæ</h3>
                   <p>A digital archive and scholarly reference library documenting the Order of Holy Mass across the Latin liturgical traditions of the Roman Catholic Church. Explore liturgical texts and historical editions for consultation, comparison, and research into the development of the Roman Rite.</p>
                   <div class="project-actions">
                     <a href="https://ordo-missae.pages.dev/" target="_blank" rel="noopener noreferrer">Visit project page <span aria-hidden="true">↗</span></a>
                     <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
                   </div>
-                </div>
+                </dialog>
               </article>
               <article class="project-card">
-                <button class="project-card-toggle" type="button" aria-expanded="false" aria-controls="project-martyrologium-details">
+                <button class="project-card-toggle" type="button" aria-haspopup="dialog" aria-controls="project-martyrologium-details">
                   <span class="project-logo-wrap"><img class="project-logo" src="assets/images/mr-icon.svg" alt="" loading="lazy"><span class="project-logo-fallback" aria-hidden="true" hidden>MR</span></span>
                   <span class="project-card-title">Martyrologium Romanum</span>
                   <span class="project-card-subtitle">Roman Martyrology</span>
                   <span class="project-card-hint">View project <span aria-hidden="true">↗</span></span>
                 </button>
-                <div class="project-details" id="project-martyrologium-details" hidden>
+                <dialog class="project-details" id="project-martyrologium-details" aria-labelledby="project-martyrologium-title">
+                  <button class="project-dialog-close" type="button" aria-label="Close project details">×</button>
+                  <h3 id="project-martyrologium-title">Martyrologium Romanum</h3>
                   <p>An online catalogue of the Roman Martyrology, bringing together commemorations of saints, blesseds, and martyrs. Browse entries by the liturgical calendar and consult this part of the Church’s liturgical and historical heritage for study, reference, and personal devotion.</p>
                   <div class="project-actions">
                     <a href="https://martyrologium-romanum.pages.dev/" target="_blank" rel="noopener noreferrer">Visit project page <span aria-hidden="true">↗</span></a>
                     <a href="https://github.com/poonchavez/martyrologium-romanum" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
                   </div>
-                </div>
+                </dialog>
               </article>
             </div>
           </div>
@@ -581,10 +585,14 @@
 
       document.querySelectorAll(".project-card-toggle").forEach((toggle) => {
         toggle.addEventListener("click", () => {
-          const expanded = toggle.getAttribute("aria-expanded") === "true";
-          toggle.setAttribute("aria-expanded", String(!expanded));
-          document.getElementById(toggle.getAttribute("aria-controls")).hidden = expanded;
-          toggle.closest(".project-card").classList.toggle("is-open", !expanded);
+          document.getElementById(toggle.getAttribute("aria-controls")).showModal();
+        });
+      });
+
+      document.querySelectorAll(".project-details").forEach((dialog) => {
+        dialog.querySelector(".project-dialog-close").addEventListener("click", () => dialog.close());
+        dialog.addEventListener("click", (event) => {
+          if (event.target === dialog) dialog.close();
         });
       });
 
